@@ -1,4 +1,4 @@
-# SmartCampus — Calm, Alive & Playful
+# PixelCampus — Calm, Alive & Playful
 
 ## 唯一直接基准
 产品负责人已认可的首页 B；对应 Git d0dce8073e623f9f2438c0404e77b6b7467c8e6b。

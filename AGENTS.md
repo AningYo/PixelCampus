@@ -1,4 +1,4 @@
-# SmartCampus — Project Instructions
+# PixelCampus — Project Instructions
 
 ## Design contract
 Before UI work, read docs/design/DESIGN_SYSTEM.md, VISUAL_GUIDELINES.md, MOTION_GUIDELINES.md and COMPONENT_GUIDELINES.md in full. PAGE_INVENTORY.md describes migration status.
