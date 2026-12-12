@@ -1,4 +1,4 @@
-# SmartCampus 项目与文档索引
+# PixelCampus 项目与文档索引
 
 更新：2026-10-09（Asia/Hong_Kong）。正式工作目录：C:/Users/77259/Documents/SmartCampus。
 
@@ -18,6 +18,6 @@
 | 任务状态／决策 | Tasks.md、Decisions.md | project_lead |
 | 本次审查与验证 | Initialization-Audit.md | project_lead；独立 QA 后续补证 |
 
-旧 docs/Design-System.md 为既有设计入口，继续保留。当前会话此前生成的 SmartCampus-init 文件包是仓库未定位时的草案，被本索引指定的实际基线取代，不能继续作为项目状态来源。
+旧 docs/Design-System.md 为既有设计入口，继续保留。早期初始化压缩包是仓库未定位时的草案，项目状态以本索引指定的实际基线为准。
 
 上述为初始化阶段历史记录。2026-10-09 Product Owner 正式批准 Sprint 1 的 S1-M04 确定性报修后端试点；任务卡 tasks/S1-M04.md、交接 handoffs/S1-M04.md。实际代码在独立任务 Worktree，尚未集成或验收；其余模块、LLM 和额外视觉迁移仍未获得实施授权。

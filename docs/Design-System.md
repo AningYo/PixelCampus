@@ -1,4 +1,4 @@
-# SmartCampus — Design System
+# PixelCampus — Design System
 
 本文件保留为兼容入口；规范已合并到 docs/design/，不再维护第二套设计参数。
 

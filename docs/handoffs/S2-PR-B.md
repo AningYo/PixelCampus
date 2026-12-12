@@ -4,8 +4,8 @@
 
 ## 已完成的 PR A 合并
 
-- PR #2：https://github.com/AningYo/SmartCampus/pull/2。合并前 HEAD 精确为 `3c97a2b3363ffc288bb1e695da0d837e97fa5b4b`，目标 main，三个 CI 全部成功、可合并。沿用 PR #1 的 merge commit 策略，带 match-head-commit 执行。
-- 合并 main：`743367bb8d940f19b00c440faed1203ae1032d4f`；其文件树与批准 HEAD 完全一致。main CI：https://github.com/AningYo/SmartCampus/actions/runs/38043480232，Node22、Node24、Python3.12 全部 SUCCESS。
+- [PR #2](https://github.com/AningYo/PixelCampus/pull/2) 合并前的 HEAD 为 `3c97a2b3363ffc288bb1e695da0d837e97fa5b4b`，目标为 main，三项 CI 均通过。合并时校验了 HEAD，沿用 PR #1 的 merge commit 策略。
+- main 合并提交为 `743367bb8d940f19b00c440faed1203ae1032d4f`，文件树与批准的 HEAD 一致。Node 22、Node 24 和 Python 3.12 检查均通过。[main CI](https://github.com/AningYo/PixelCampus/actions/runs/38043480232)
 - 正式 main 本轮重新运行 Python194、JS73 全通过；独立 localhost:4205 启动、静态资源200、未登录401、创建201/同key重试200/异内容409、Student处理403、Staff受理/完成200、三条历史均通过。
 - 正式目录原有 Tasks/S1任务文档修改先保存再恢复；Tasks 冲突保留用户原 S1 行和说明，同时纳入新 S2 行。原 Proposal/output 未跟踪文件未编辑；恢复用 stash `28b3d2c9fadbca750e0489bef593e4cddffd5cb8` 保留。所有旧 Worktree、用户配置和数据库保留。
 
